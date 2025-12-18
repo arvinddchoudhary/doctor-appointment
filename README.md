@@ -9,10 +9,6 @@ ___
 </a>
 <a href="Spring Boot url" >
     <img alt="Spring Boot" src="https://img.shields.io/badge/Spring Boot-3.1.4-brightgreen.svg" />
-</a>
-<a href="License url" >
-    <img alt="BSD Clause 3" src="https://img.shields.io/badge/License-BSD_3--Clause-blue.svg"/>
-</a>
 </p>
 
 ---
